@@ -11,7 +11,7 @@
    "matriculas": 187,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 10,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 86,
    "estabelecimentos_servico_fono": 10,
@@ -35,7 +35,7 @@
    "matriculas": 105,
    "matriculas_ead": 0,
    "concluintes": 19,
-   "polos_ead": 3,
+   "polos_ead": 0,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 11,
    "estabelecimentos_servico_fono": 2,
@@ -56,7 +56,7 @@
    "matriculas": 102,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 1,
+   "polos_ead": 0,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 4,
    "estabelecimentos_servico_fono": 2,
@@ -76,7 +76,7 @@
    "matriculas": 102,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 21,
    "estabelecimentos_servico_fono": 11,
@@ -97,7 +97,7 @@
    "matriculas": 41,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 14,
    "estabelecimentos_servico_fono": 6,
@@ -105,26 +105,6 @@
    "servicos_fono": [
     "107/004",
     "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5100250",
-   "nome": "Alta Floresta",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 9,
-   "estabelecimentos_servico_fono": 5,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
-    "107/004",
     "135/010"
    ]
   },
@@ -148,45 +128,6 @@
    ]
   },
   {
-   "codigo": "5101407",
-   "nome": "Aripuanã",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 2,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 2,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5102678",
-   "nome": "Campo Verde",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 6,
-   "estabelecimentos_servico_fono": 2,
-   "estabelecimentos_servico_fono_total": 4,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
    "codigo": "5103205",
    "nome": "Colíder",
    "uf": "MT",
@@ -196,54 +137,13 @@
    "matriculas": 7,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 0,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 7,
    "estabelecimentos_servico_fono": 3,
    "estabelecimentos_servico_fono_total": 4,
    "servicos_fono": [
     "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5103353",
-   "nome": "Confresa",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": null,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 2,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5102504",
-   "nome": "Cáceres",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 6,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 3,
-   "servicos_fono": [
-    "107/004",
-    "135/005",
     "135/010"
    ]
   },
@@ -277,7 +177,7 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 2,
    "estabelecimentos_servico_fono": 5,
@@ -285,65 +185,6 @@
    "servicos_fono": [
     "107/004",
     "135/010"
-   ]
-  },
-  {
-   "codigo": "5105150",
-   "nome": "Juína",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 1,
-   "estabelecimentos_servico_fono": 2,
-   "estabelecimentos_servico_fono_total": 2,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5105259",
-   "nome": "Lucas do Rio Verde",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 24,
-   "estabelecimentos_servico_fono": 4,
-   "estabelecimentos_servico_fono_total": 5,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5105622",
-   "nome": "Mirassol d'Oeste",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 3,
-   "estabelecimentos_servico_fono": 2,
-   "estabelecimentos_servico_fono_total": 2,
-   "servicos_fono": [
-    "107/004"
    ]
   },
   {
@@ -356,7 +197,7 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 3,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 10,
    "estabelecimentos_servico_fono": 11,
@@ -364,26 +205,6 @@
    "servicos_fono": [
     "107/004",
     "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5106240",
-   "nome": "Nova Ubiratã",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 2,
-   "estabelecimentos_servico_fono": 2,
-   "estabelecimentos_servico_fono_total": 2,
-   "servicos_fono": [
-    "107/004",
     "135/010"
    ]
   },
@@ -427,23 +248,6 @@
    ]
   },
   {
-   "codigo": "5106802",
-   "nome": "Porto dos Gaúchos",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": null,
-   "estabelecimentos_servico_fono": null,
-   "estabelecimentos_servico_fono_total": null,
-   "servicos_fono": null
-  },
-  {
    "codigo": "5107040",
    "nome": "Primavera do Leste",
    "uf": "MT",
@@ -453,7 +257,7 @@
    "matriculas": 176,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 3,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 20,
    "estabelecimentos_servico_fono": 6,
@@ -461,68 +265,6 @@
    "servicos_fono": [
     "107/004",
     "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5107065",
-   "nome": "Querência",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 2,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 1,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5107925",
-   "nome": "Sorriso",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 25,
-   "estabelecimentos_servico_fono": 9,
-   "estabelecimentos_servico_fono_total": 11,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5107941",
-   "nome": "Tabaporã",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 1,
-   "estabelecimentos_servico_fono": 2,
-   "estabelecimentos_servico_fono_total": 3,
-   "servicos_fono": [
-    "107/004",
     "135/010"
    ]
   },
@@ -536,51 +278,11 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 4,
    "estabelecimentos_servico_fono": 5,
    "estabelecimentos_servico_fono_total": 8,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5108006",
-   "nome": "Tapurah",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": null,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 1,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "5100201",
-   "nome": "Água Boa",
-   "uf": "MT",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 3,
-   "estabelecimentos_servico_fono": 4,
-   "estabelecimentos_servico_fono_total": 7,
    "servicos_fono": [
     "107/004",
     "135/010"

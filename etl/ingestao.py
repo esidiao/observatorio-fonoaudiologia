@@ -481,7 +481,10 @@ def agregar_normalizado(cursos, locais, alunos, ies, mun_por_uf,
             mant = ies.get(cod_ies, {}).get("mantenedora") or f"IES:{cod_ies}"
             vagas_mantenedora[uf][mant] += vagas
 
-    # --- polos: tabela própria, contados por LOCAL distinto
+    # --- polos: LOCAL COM ALUNO (tabela de aluno, nível 3), contado distinto
+    #
+    # Até 2026-12-07 contavam os locais apenas DECLARADOS (tabela de local de
+    # oferta): 1.404 municípios com polo ativo, quando há aluno em 427.
     #
     # Contar linhas inflaria: a tabela tem uma linha por (local x curso), então
     # um polo que atende três cursos apareceria três vezes. Contar
@@ -489,7 +492,7 @@ def agregar_normalizado(cursos, locais, alunos, ies, mun_por_uf,
     # não — e é por isso que a contagem não soma sede com polo.
     # SÃO TRÊS POPULAÇÕES, E SOMÁ-LAS PRODUZ UM NÚMERO QUE NÃO MEDE NADA.
     #
-    # A bandeira `IN_LOCAL_OFERTA_POLO` marca, na mesma tabela:
+    # A tabela traz, na mesma estrutura:
     #
     #     polo de curso a distância em extinção   a rede que está sendo desfeita
     #     polo de curso ativo não presencial      a rede que ficou de pé
@@ -523,8 +526,8 @@ def agregar_normalizado(cursos, locais, alunos, ies, mun_por_uf,
     polos_sem_uf = {True: set(), False: set()}
     polos_sem_codigo = {True: 0, False: 0}
     for linha in locais:
-        if (linha.get("IN_LOCAL_OFERTA_POLO") or "").strip() != "1":
-            continue
+        if (linha.get("TP_NIVEL_AGREGACAO") or "").strip() != "3":
+            raise SystemExit("[ERRO] a fatia de polos tem de ser só do nível 3.")
         uf = (linha.get("SG_UF_LO") or "").strip().upper()
         cod_curso_sem_uf = (linha.get("CO_CURSO") or "").strip()
         if uf not in ufs:
@@ -565,10 +568,7 @@ def agregar_normalizado(cursos, locais, alunos, ies, mun_por_uf,
     for uf, d in ufs.items():
         # Contagem de LOCAIS DISTINTOS, nao de linhas: a tabela tem uma linha
         # por (local x curso), e um polo que atende tres cursos apareceria
-        # tres vezes. E nao se somam bandeiras: `IN_SEDE` e
-        # `IN_LOCAL_OFERTA_POLO` não são exclusivos — há local que é os
-        # dois —, então somar sede com polo contaria o mesmo endereço
-        # duas vezes.
+        # tres vezes.
         d["ead_polos_registros"] = len(polos_por_uf.get(uf, ()))
         d["_municipios_polo"] = polos_mun_por_uf.get(uf, set())
         d["polos_em_extincao"] = len(polos_ext_por_uf.get(uf, ()))
@@ -744,10 +744,10 @@ def main():
     print(f"[INGESTAO] esquema: {esquema}")
     sem_localizacao = None
     if esquema == "normalizado":
-        locais = carregar_fatia("local_oferta_fonoaudiologia", args.ano)
+        locais = carregar_fatia("aluno_local_fonoaudiologia", args.ano)
         alunos = carregar_fatia("aluno_fonoaudiologia", args.ano)
-        print(f"[INGESTAO] {len(linhas)} cursos, {len(locais)} locais de "
-              f"oferta, {len(alunos)} linhas de aluno (nível curso)")
+        print(f"[INGESTAO] {len(linhas)} cursos, {len(locais)} locais com "
+              f"aluno, {len(alunos)} linhas de aluno (nível curso)")
         ufs, municipios, sem_localizacao = agregar_normalizado(
             linhas, locais, alunos, ies, mun_por_uf, nomes, populacao)
     else:

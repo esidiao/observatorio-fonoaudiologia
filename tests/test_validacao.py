@@ -53,23 +53,22 @@ VAGAS_EAD = 0                    # encerrada por decreto
 VAGAS_EM_EXTINCAO = 39580        # fora da capacidade ativa, publicada ao lado
 VAGAS_TOTAL_ATIVA = 56685        # presencial + semipresencial
 
-# Polos contados por LOCAL distinto e separados pela situação do curso que
-# atendem. Polo de curso presencial não entra em nenhum dos dois: a fonte marca
-# 100 endereços de curso presencial como polo, e contá-los como alcance de
-# oferta não presencial seria inflar o país.
-POLOS_REGISTROS = 3345           # rede ativa (semipresencial)
-POLOS_MUNICIPIOS = 1404
-POLOS_EM_EXTINCAO = 5755         # rede que está sendo desmontada
-POLOS_EM_EXTINCAO_MUNICIPIOS = 1851
+# Polo é LOCAL COM ALUNO (tabela de aluno, nível 3), contado distinto e separado
+# pela situação do curso. Os locais apenas declarados eram 3.345 em 1.404
+# municípios (rede ativa). Curso presencial não entra.
+POLOS_REGISTROS = 567            # rede ativa (semipresencial)
+POLOS_MUNICIPIOS = 427
+POLOS_EM_EXTINCAO = 1747         # rede que está sendo desmontada
+POLOS_EM_EXTINCAO_MUNICIPIOS = 930
 # Polo que a fonte não localiza: contado e declarado, nunca atribuído a UF.
-POLOS_SEM_UF_ATIVOS = 21
-POLOS_SEM_UF_EM_EXTINCAO = 26
+POLOS_SEM_UF_ATIVOS = 0
+POLOS_SEM_UF_EM_EXTINCAO = 0
 # Linhas de polo que a fonte traz sem identificar o local. O código vazio
 # entrava no conjunto de locais como se fosse um local, e todas as linhas sem
 # código de uma mesma UF colapsavam em UM polo que não existe. O município
 # delas, que é conhecido, continua contando no alcance.
-POLOS_SEM_CODIGO_ATIVOS = 9
-POLOS_SEM_CODIGO_EM_EXTINCAO = 21
+POLOS_SEM_CODIGO_ATIVOS = 0
+POLOS_SEM_CODIGO_EM_EXTINCAO = 0
 
 # Pessoas NÃO se filtram por situação: quem está matriculado agora existe, e
 # tem direito a concluir no formato em que ingressou.
@@ -247,9 +246,9 @@ def test_polos_ead():
     """
     As três populações de polo, contadas separadamente.
 
-    A bandeira de polo marca, na mesma tabela, a rede de curso em extinção, a
-    de curso ativo não presencial e o endereço de curso PRESENCIAL. Somar as
-    três publica um alcance que não corresponde a rede nenhuma.
+    A rede de curso em extinção e a de curso ativo não presencial são contadas
+    à parte; curso presencial não entra. Somar as três publica um alcance que
+    não corresponde a rede nenhuma.
 
     E o polo que a fonte não localiza é contado e declarado, nunca atribuído: o
     total nacional é a soma das UFs, então sem essa declaração ele fica alguns

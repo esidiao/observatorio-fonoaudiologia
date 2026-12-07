@@ -185,7 +185,7 @@ def abrir_censo(ano, espelho=None):
               + ("ok" if conferido else "NÃO FOI POSSÍVEL (sem rede)"))
         z = ZipLocal(local)
         origem = {"lido_de": "espelho local",
-                  "espelho": str(local),
+                  "espelho": local.name,
                   "espelho_bytes": bytes_locais,
                   "espelho_confere_com_publicado": conferido,
                   "bytes_publicados": publicado}
@@ -517,6 +517,20 @@ def _extrair_normalizado(z, url, ano, rotulo, alvo_curso, alvo_ies,
     print(f"[CENSO] níveis na fatia: {niveis} | na fonte: "
           f"{niveis_na_fonte if niveis_na_fonte else 'não remedido (cache)'}")
 
+    # Nível de local de oferta: diz ONDE há aluno. Serve só para contar polo, nunca
+    # para somar pessoas (isso é o nível de curso, acima).
+    destino_polo = DADOS / f"aluno_local_{slug(rotulo)}_{ano}.csv"
+    escritas_polo = _cache_vale(destino_polo, prov_anterior,
+                                "linhas_aluno_nivel_local", rebaixar)
+    if escritas_polo is None:
+        _, escritas_polo, _ = _fatiar(
+            z, alvo_aluno, destino_polo, rotulo,
+            codificacao_do_membro(z, alvo_aluno),
+            extra=lambda valor: (valor or "").strip() == NIVEL_LOCAL,
+            extra_coluna="TP_NIVEL_AGREGACAO")
+    print(f"[CENSO] {escritas_polo} linhas de aluno por local de oferta "
+          f"-> {destino_polo.name}")
+
     # Cadastro de IES.
     destino_ies = DADOS / f"ies_{ano}.csv"
     n_ies = 0
@@ -558,6 +572,7 @@ def _extrair_normalizado(z, url, ano, rotulo, alvo_curso, alvo_ies,
         "linhas_curso": escritas,
         "linhas_local_oferta": escritas_lo,
         "linhas_aluno_nivel_curso": escritas_al,
+        "linhas_aluno_nivel_local": escritas_polo,
         # DOIS campos, porque sao duas perguntas diferentes:
         #   na_fatia  o que ficou gravado aqui — tem de ser so o nivel 2;
         #   na_fonte  o que a tabela do INEP trazia — so e conhecido quando a
@@ -569,11 +584,10 @@ def _extrair_normalizado(z, url, ano, rotulo, alvo_curso, alvo_ies,
         "aluno_nivel_usado": NIVEL_CURSO,
         "aluno_nivel_nota": (
             "A tabela de aluno conta a MESMA pessoa em três níveis de "
-            "agregação (1 IES, 2 curso, 3 local de oferta). Só o nível 2 é "
-            "lido; somar a tabela inteira triplicaria o país. No nível 3 o "
-            "INEP suprime contagens de até três por proteção de dado pessoal, "
-            "então perfil por local de oferta teria buraco nos lugares "
-            "pequenos."),
+            "agregação (1 IES, 2 curso, 3 local de oferta). As pessoas são "
+            "somadas só no nível 2; somar a tabela inteira triplicaria o país. "
+            "O nível 3 é usado apenas para saber onde há aluno, que é o que "
+            "define um polo."),
         "ies_cadastradas": n_ies,
         "extraido_em": date.today().isoformat(),
         **(origem or {"lido_de": "INEP por Range"}),
