@@ -11,7 +11,7 @@
    "matriculas": 1006,
    "matriculas_ead": 0,
    "concluintes": 142,
-   "polos_ead": 81,
+   "polos_ead": 6,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 620,
    "estabelecimentos_servico_fono": 89,
@@ -35,7 +35,7 @@
    "matriculas": 81,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 6,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 23,
    "estabelecimentos_servico_fono": 8,
@@ -56,7 +56,7 @@
    "matriculas": 97,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 3,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 19,
    "estabelecimentos_servico_fono": 5,
@@ -76,7 +76,7 @@
    "matriculas": 131,
    "matriculas_ead": 0,
    "concluintes": 16,
-   "polos_ead": 5,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 47,
    "estabelecimentos_servico_fono": 17,
@@ -98,7 +98,7 @@
    "matriculas": 210,
    "matriculas_ead": 0,
    "concluintes": 32,
-   "polos_ead": 3,
+   "polos_ead": 0,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 47,
    "estabelecimentos_servico_fono": 9,
@@ -119,7 +119,7 @@
    "matriculas": 19,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 7,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 114,
    "estabelecimentos_servico_fono": 16,
@@ -142,7 +142,7 @@
    "matriculas": 136,
    "matriculas_ead": 0,
    "concluintes": 20,
-   "polos_ead": 3,
+   "polos_ead": 1,
    "tem_curso_presencial": true,
    "fonoaudiologos_sus": 23,
    "estabelecimentos_servico_fono": 2,
@@ -150,70 +150,6 @@
    "servicos_fono": [
     "107/004",
     "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3300100",
-   "nome": "Angra dos Reis",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 29,
-   "estabelecimentos_servico_fono": 9,
-   "estabelecimentos_servico_fono_total": 14,
-   "servicos_fono": [
-    "107/004",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3300209",
-   "nome": "Araruama",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 19,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 9,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3300407",
-   "nome": "Barra Mansa",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 3,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 23,
-   "estabelecimentos_servico_fono": 6,
-   "estabelecimentos_servico_fono_total": 8,
-   "servicos_fono": [
-    "107/004",
-    "107/005",
-    "135/005",
     "135/010"
    ]
   },
@@ -227,7 +163,7 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 10,
    "estabelecimentos_servico_fono": 3,
@@ -235,247 +171,6 @@
    "servicos_fono": [
     "107/004",
     "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3300456",
-   "nome": "Belford Roxo",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 4,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 36,
-   "estabelecimentos_servico_fono": 16,
-   "estabelecimentos_servico_fono_total": 24,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3300506",
-   "nome": "Bom Jardim",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 7,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 1,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3300803",
-   "nome": "Cachoeiras de Macacu",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 11,
-   "estabelecimentos_servico_fono": 5,
-   "estabelecimentos_servico_fono_total": 5,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3301108",
-   "nome": "Cantagalo",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 7,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 1,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3301504",
-   "nome": "Cordeiro",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 9,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 3,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3301702",
-   "nome": "Duque de Caxias",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 8,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 102,
-   "estabelecimentos_servico_fono": 9,
-   "estabelecimentos_servico_fono_total": 15,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "107/008",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3301850",
-   "nome": "Guapimirim",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 13,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 7,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3301900",
-   "nome": "Itaboraí",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 3,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 9,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 4,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302007",
-   "nome": "Itaguaí",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 29,
-   "estabelecimentos_servico_fono": 10,
-   "estabelecimentos_servico_fono_total": 18,
-   "servicos_fono": [
-    "107/004",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302106",
-   "nome": "Itaocara",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 9,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 3,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302254",
-   "nome": "Itatiaia",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 5,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 3,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302270",
-   "nome": "Japeri",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 10,
-   "estabelecimentos_servico_fono": 6,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
     "135/010"
    ]
   },
@@ -489,7 +184,7 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 6,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 78,
    "estabelecimentos_servico_fono": 8,
@@ -497,167 +192,6 @@
    "servicos_fono": [
     "107/004",
     "107/006",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302502",
-   "nome": "Magé",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 13,
-   "estabelecimentos_servico_fono": 5,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302700",
-   "nome": "Maricá",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 34,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 10,
-   "servicos_fono": [
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302809",
-   "nome": "Mendes",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 6,
-   "estabelecimentos_servico_fono": 4,
-   "estabelecimentos_servico_fono_total": 4,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302858",
-   "nome": "Mesquita",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 16,
-   "estabelecimentos_servico_fono": 5,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
-    "107/004",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3302908",
-   "nome": "Miguel Pereira",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 6,
-   "estabelecimentos_servico_fono": 5,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3303203",
-   "nome": "Nilópolis",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 3,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 12,
-   "estabelecimentos_servico_fono": null,
-   "estabelecimentos_servico_fono_total": 1,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3303500",
-   "nome": "Nova Iguaçu",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 9,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 48,
-   "estabelecimentos_servico_fono": 5,
-   "estabelecimentos_servico_fono_total": 15,
-   "servicos_fono": [
-    "107/004",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3303807",
-   "nome": "Paraty",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 3,
-   "estabelecimentos_servico_fono": 2,
-   "estabelecimentos_servico_fono_total": 3,
-   "servicos_fono": [
-    "107/004",
     "135/005",
     "135/010"
    ]
@@ -672,73 +206,11 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 5,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 40,
    "estabelecimentos_servico_fono": 6,
    "estabelecimentos_servico_fono_total": 10,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3304003",
-   "nome": "Piraí",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 4,
-   "estabelecimentos_servico_fono": 2,
-   "estabelecimentos_servico_fono_total": 2,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3304144",
-   "nome": "Queimados",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 10,
-   "estabelecimentos_servico_fono": 6,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3304201",
-   "nome": "Resende",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 17,
-   "estabelecimentos_servico_fono": 13,
-   "estabelecimentos_servico_fono_total": 20,
    "servicos_fono": [
     "107/004",
     "107/006",
@@ -756,114 +228,12 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 8,
    "estabelecimentos_servico_fono": 2,
    "estabelecimentos_servico_fono_total": 3,
    "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3304524",
-   "nome": "Rio das Ostras",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 18,
-   "estabelecimentos_servico_fono": 4,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3304706",
-   "nome": "Santo Antônio de Pádua",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 5,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 3,
-   "servicos_fono": [
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3305505",
-   "nome": "Saquarema",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 2,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 33,
-   "estabelecimentos_servico_fono": 6,
-   "estabelecimentos_servico_fono_total": 12,
-   "servicos_fono": [
-    "107/004",
-    "107/006",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3305554",
-   "nome": "Seropédica",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 6,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 2,
-   "servicos_fono": [
-    "107/004",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3304805",
-   "nome": "São Fidélis",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 4,
-   "estabelecimentos_servico_fono": 1,
-   "estabelecimentos_servico_fono_total": 4,
-   "servicos_fono": [
-    "107/004",
     "135/010"
    ]
   },
@@ -877,7 +247,7 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 5,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 54,
    "estabelecimentos_servico_fono": 11,
@@ -899,7 +269,7 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 5,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 19,
    "estabelecimentos_servico_fono": 5,
@@ -908,26 +278,6 @@
     "107/004",
     "107/006",
     "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3305208",
-   "nome": "São Pedro da Aldeia",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 3,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 10,
-   "estabelecimentos_servico_fono": 3,
-   "estabelecimentos_servico_fono_total": 6,
-   "servicos_fono": [
-    "107/004",
     "135/010"
    ]
   },
@@ -941,7 +291,7 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 28,
    "estabelecimentos_servico_fono": 3,
@@ -953,23 +303,6 @@
    ]
   },
   {
-   "codigo": "3305901",
-   "nome": "Trajano de Moraes",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 1,
-   "estabelecimentos_servico_fono": null,
-   "estabelecimentos_servico_fono_total": null,
-   "servicos_fono": null
-  },
-  {
    "codigo": "3306008",
    "nome": "Três Rios",
    "uf": "RJ",
@@ -979,33 +312,13 @@
    "matriculas": 0,
    "matriculas_ead": 0,
    "concluintes": 0,
-   "polos_ead": 2,
+   "polos_ead": 1,
    "tem_curso_presencial": false,
    "fonoaudiologos_sus": 9,
    "estabelecimentos_servico_fono": 5,
    "estabelecimentos_servico_fono_total": 8,
    "servicos_fono": [
     "107/004",
-    "135/005",
-    "135/010"
-   ]
-  },
-  {
-   "codigo": "3306107",
-   "nome": "Valença",
-   "uf": "RJ",
-   "vagas_presencial": 0,
-   "cursos_presencial": 0,
-   "n_ies": 0,
-   "matriculas": 0,
-   "matriculas_ead": 0,
-   "concluintes": 0,
-   "polos_ead": 1,
-   "tem_curso_presencial": false,
-   "fonoaudiologos_sus": 9,
-   "estabelecimentos_servico_fono": 4,
-   "estabelecimentos_servico_fono_total": 4,
-   "servicos_fono": [
     "135/005",
     "135/010"
    ]

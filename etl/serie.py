@@ -92,9 +92,8 @@ def _agregar_normalizado(z, ano, rotulo, alvo, alvo_ies):
     """
     Agrega uma edição do esquema normalizado para a série.
 
-    Os polos NÃO são lidos aqui. Eles moram na tabela de local de oferta, que
-    tem 1,6 GB, e a série leria essa tabela inteira para extrair duas
-    contagens. Em vez disso, usa-se a fatia que o `extrair_censo.py` já grava
+    Os polos NÃO são lidos aqui. Eles saem da tabela de aluno, que é grande, e
+    a série a leria inteira para extrair duas contagens. Em vez disso, usa-se a fatia que o `extrair_censo.py` já grava
     quando o pipeline roda aquela edição; se ela não existir, os dois campos
     saem NULOS — "não medido nesta passada" é verdade, zero não é.
     """
@@ -256,9 +255,9 @@ def _polos_da_fatia(ano, rotulo):
     leu, e "não medido" é diferente de "não há".
     """
     from extrair_censo import slug
-    caminho = DADOS / f"local_oferta_{slug(rotulo)}_{ano}.csv"
+    caminho = DADOS / f"aluno_local_{slug(rotulo)}_{ano}.csv"
     if not caminho.exists():
-        print(f"[SERIE] {ano}: sem a fatia de local de oferta; polos ficam nulos")
+        print(f"[SERIE] {ano}: sem a fatia de aluno por local; polos ficam nulos")
         return {}, {}
     # Mesma regra do pipeline, e pelos mesmos motivos: polo de curso
     # PRESENCIAL nao e alcance de oferta a distancia, e polo de curso em
@@ -277,8 +276,6 @@ def _polos_da_fatia(ano, rotulo):
     registros, municipios = defaultdict(set), defaultdict(set)
     with open(caminho, encoding="utf-8", newline="") as f:
         for linha in csv.DictReader(f, delimiter=";"):
-            if (linha.get("IN_LOCAL_OFERTA_POLO") or "").strip() != "1":
-                continue
             sigla = (linha.get("SG_UF_LO") or "").strip().upper()
             if not sigla:
                 continue

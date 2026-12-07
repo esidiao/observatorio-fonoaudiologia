@@ -147,7 +147,7 @@ INDICADORES = [
 
     _i("polos_em_extincao", "Polos em extinção",
        "Polos de apoio de cursos em extinção", "Território",
-       "Locais de apoio presencial que atendem cursos declarados em extinção. "
+       "Locais de apoio presencial com aluno em curso declarado em extinção. "
        "São a rede que a regulação está desmontando, e continuam recebendo "
        "estudante enquanto as turmas existentes não se formam. Contados por "
        "local distinto, não por linha: a fonte tem uma linha por local e "
@@ -156,7 +156,7 @@ INDICADORES = [
 
     _i("polos_em_extincao_municipios", "Munic. com polo em extinção",
        "Municípios alcançados por polo de curso em extinção", "Território",
-       "Municípios que têm ao menos um polo de apoio de curso em extinção. "
+       "Municípios com ao menos um polo com aluno em curso em extinção. "
        "Publicado ao lado do alcance ativo porque a diferença entre os dois é "
        "o tamanho do recuo territorial que a mudança de regulação provoca.",
        "municípios", "contextual", "Censo INEP", dec=0),
@@ -288,13 +288,14 @@ INDICADORES = [
 
     _i("ead_polos_registros", "Polos EaD", "Polos EaD (registros)",
        "Território",
-       "Registros de polo de apoio presencial de cursos EaD no estado. Um "
-       "município pode ter mais de um polo.",
+       "Locais com aluno em curso a distância ou semipresencial em atividade "
+       "no estado. Local apenas declarado, sem aluno, não conta.",
        "registros", "contextual", "Censo INEP", dec=0, aliases=["polos"]),
 
     _i("ead_polos_municipios", "Municípios com polo",
        "Municípios com polo EaD", "Território",
-       "Municípios distintos que abrigam ao menos um polo EaD.",
+       "Municípios distintos com ao menos um polo que tem aluno, em curso "
+       "em atividade.",
        "municípios", "contextual", "Censo INEP", dec=0),
 
     _i("municipios_so_ead", "Municípios só EaD",
@@ -485,8 +486,8 @@ INDICADORES = [
        "cursos", "contextual", "Censo INEP", dec=0),
 
     _i("polos_ead", "Polos EaD", "Polos de EaD no município", "Território",
-       "Polos de apoio presencial de cursos a distância registrados no "
-       "município. É por eles que a EaD alcança território sem curso "
+       "Polos com aluno em cursos a distância ou semipresenciais no "
+       "município, um por curso atendido. É por eles que a EaD alcança território sem curso "
        "presencial.",
        "registros", "contextual", "Censo INEP", dec=0),
 

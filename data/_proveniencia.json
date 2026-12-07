@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-26",
+  "gerado_em": "2026-12-07",
   "fontes": {
     "censo": {
       "presente": true,
@@ -20,15 +20,20 @@
       "linhas_curso": 209,
       "linhas_local_oferta": 9409,
       "linhas_aluno_nivel_curso": 209,
+      "linhas_aluno_nivel_local": 2489,
       "aluno_niveis_na_fatia": {
         "2": 209
       },
       "aluno_niveis_na_fonte": null,
       "aluno_nivel_usado": "2",
-      "aluno_nivel_nota": "A tabela de aluno conta a MESMA pessoa em três níveis de agregação (1 IES, 2 curso, 3 local de oferta). Só o nível 2 é lido; somar a tabela inteira triplicaria o país. No nível 3 o INEP suprime contagens de até três por proteção de dado pessoal, então perfil por local de oferta teria buraco nos lugares pequenos.",
+      "aluno_nivel_nota": "A tabela de aluno conta a MESMA pessoa em três níveis de agregação (1 IES, 2 curso, 3 local de oferta). As pessoas são somadas só no nível 2; somar a tabela inteira triplicaria o país. O nível 3 é usado apenas para saber onde há aluno, que é o que define um polo.",
       "ies_cadastradas": 2550,
-      "extraido_em": "2026-11-26",
-      "lido_de": "INEP por Range"
+      "extraido_em": "2026-12-07",
+      "lido_de": "espelho local",
+      "espelho": "microdados_censo_educacao_superior_2025.zip",
+      "espelho_bytes": 272348881,
+      "espelho_confere_com_publicado": true,
+      "bytes_publicados": 272348881
     },
     "cpc": {
       "presente": true,

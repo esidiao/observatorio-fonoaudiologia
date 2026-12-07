@@ -66,11 +66,14 @@
       {% if panorama.ufs_sem_oferta | length == 1 %}não tem{% else %}não têm{% endif %}
       nenhum curso presencial.
       {% endif %}
-      {% if panorama.pct_ead is not none %}
+      {% if panorama.pct_ead %}
       {{ panorama.pct_ead | numero }}% dessas vagas são a distância,
       registradas na sede da mantenedora e atendidas por
       {{ panorama.polos_registros | numero }} polos
       espalhados por {{ panorama.polos_municipios | numero }} municípios.
+      {% elif panorama.polos_registros %}
+      Fora da sede, há alunos em {{ panorama.polos_registros | numero }} polos
+      de cursos em atividade, em {{ panorama.polos_municipios | numero }} municípios.
       {% endif %}
     </p>
     {% endif %}
